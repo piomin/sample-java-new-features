@@ -2,8 +2,9 @@ package pl.piomin.java.samples.format;
 
 import org.junit.jupiter.api.Test;
 
-import java.util.Arrays;
 import java.util.HexFormat;
+
+import static org.junit.jupiter.api.Assertions.assertArrayEquals;
 
 public class FormatTests {
 
@@ -16,6 +17,6 @@ public class FormatTests {
         System.out.println(hex);
 
         byte[] output = format.parseHex(hex);
-        assert Arrays.compare(input, output) == 0;
+        assertArrayEquals(input, output);
     }
 }
