@@ -2,7 +2,6 @@ package pl.piomin.java.samples.structuredconcurrency;
 
 import org.junit.jupiter.api.Test;
 
-import java.util.concurrent.ExecutionException;
 import java.util.concurrent.StructuredTaskScope;
 import java.util.function.Supplier;
 
@@ -12,7 +11,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 public class StructuredConcurrencyTests {
 
     @Test
-    void shouldFinish() throws InterruptedException, ExecutionException {
+    void shouldFinish() throws InterruptedException {
         try (var scope = StructuredTaskScope.open(StructuredTaskScope.Joiner.<Object>allSuccessfulOrThrow())) {
             Supplier<String> user  = scope.fork(this::findUser);
             Supplier<Integer> order = scope.fork(this::fetchOrder);

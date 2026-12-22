@@ -17,21 +17,21 @@ public class SequencedCollectionTests {
         s.add(0);
         s.add(9);
         System.out.println(s);
-        assertEquals(s.getFirst(), 0);
-        assertEquals(s.getLast(), 9);
+        assertEquals(0, s.getFirst());
+        assertEquals(9, s.getLast());
         s.addFirst(5);
         s.addLast(10);
         System.out.println(s);
-        assertEquals(s.getFirst(), 5);
-        assertEquals(s.getLast(), 10);
+        assertEquals(5, s.getFirst());
+        assertEquals(10, s.getLast());
         s.removeFirst();
         s.removeLast();
-        assertEquals(s.getFirst(), 0);
-        assertEquals(s.getLast(), 9);
+        assertEquals(0, s.getFirst());
+        assertEquals(9, s.getLast());
         s = s.reversed();
         System.out.println(s);
-        assertEquals(s.getFirst(), 9);
-        assertEquals(s.getLast(), 0);
+        assertEquals(9, s.getFirst());
+        assertEquals(0, s.getLast());
     }
 
     @Test
@@ -40,20 +40,20 @@ public class SequencedCollectionTests {
         s.add(0);
         s.add(9);
         System.out.println(s);
-        assertEquals(s.getFirst(), 0);
-        assertEquals(s.getLast(), 9);
+        assertEquals(0, s.getFirst());
+        assertEquals(9, s.getLast());
         s.addFirst(5);
         s.addLast(10);
         System.out.println(s);
-        assertEquals(s.getFirst(), 5);
-        assertEquals(s.getLast(), 10);
+        assertEquals(5, s.getFirst());
+        assertEquals(10, s.getLast());
         s.removeFirst();
         s.removeLast();
-        assertEquals(s.getFirst(), 0);
-        assertEquals(s.getLast(), 9);
+        assertEquals(0, s.getFirst());
+        assertEquals(9, s.getLast());
         s = s.reversed();
         System.out.println(s);
-        assertEquals(s.getFirst(), 9);
-        assertEquals(s.getLast(), 0);
+        assertEquals(9, s.getFirst());
+        assertEquals(0, s.getLast());
     }
 }

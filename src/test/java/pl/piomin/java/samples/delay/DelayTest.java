@@ -1,6 +1,5 @@
 package pl.piomin.java.samples.delay;
 
-import lombok.extern.slf4j.Slf4j;
 import org.junit.jupiter.api.Test;
 import pl.piomin.java.samples.helper.DelayedEvent;
 

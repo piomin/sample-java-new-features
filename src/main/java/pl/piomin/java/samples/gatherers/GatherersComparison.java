@@ -4,7 +4,6 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Gatherer;
 import java.util.stream.Gatherers;
-import java.util.stream.Stream;
 
 /**
  * Stream Gatherers (JEP 485, Java 24): custom intermediate operations. Before, the stream API had a fixed set

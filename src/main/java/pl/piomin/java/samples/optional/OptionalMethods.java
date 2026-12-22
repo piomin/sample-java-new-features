@@ -7,7 +7,7 @@ import java.util.Optional;
 
 public class OptionalMethods {
 
-    private PersonRepository repository = new PersonRepository();
+    private final PersonRepository repository = new PersonRepository();
 
     public Person getPersonById(Long id) {
         Optional<Person> personOpt = repository.findById(id);

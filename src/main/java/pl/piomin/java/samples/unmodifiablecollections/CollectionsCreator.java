@@ -1,7 +1,5 @@
 package pl.piomin.java.samples.unmodifiablecollections;
 
-import pl.piomin.java.samples.privatemethods.ExampleInterface;
-
 import java.util.*;
 
 public class CollectionsCreator {

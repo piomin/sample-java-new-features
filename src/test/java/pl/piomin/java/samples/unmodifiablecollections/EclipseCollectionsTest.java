@@ -1,6 +1,5 @@
 package pl.piomin.java.samples.unmodifiablecollections;
 
-import org.eclipse.collections.api.block.procedure.Procedure;
 import org.eclipse.collections.api.factory.Lists;
 import org.eclipse.collections.api.list.MutableList;
 import org.junit.jupiter.api.Assertions;
